@@ -1,70 +1,138 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agro Forte, Futuro Sustentável</title>
+    <title>Agro Forte | Futuro Sustentável</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <header>
-        <div class="container">
-            <div class="logo">Agro<span>Sustentável</span></div>
-            <nav>
-                <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#pilares">Pilares</a></li>
-                    <li><a href="#tecnologia">Tecnologia</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
-        </div>
+        <nav class="container">
+            <div class="logo">Agro<span>Forte</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Quem Somos</a></li>
+                <li><a href="#conteudo">Artigos</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato" class="btn-contato">Contato</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <section id="inicio" class="hero">
-        <div class="hero-content">
-            <h1>Agro Forte, Futuro Sustentável</h1>
-            <p>O equilíbrio perfeito entre a alta produtividade no campo e a preservação do meio ambiente.</p>
-            <a href="#pilares" class="btn">Saiba Mais</a>
-        </div>
-    </section>
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Equilíbrio entre produção e meio ambiente</h1>
+                <p class="hero-subtitle">Conteúdo prático, confiável e focado na inovação para o produtor rural que busca o futuro da sustentabilidade e rentabilidade.</p>
+                <a href="#conteudo" class="cta-button">Iniciar Leitura</a>
+            </div>
+        </section>
 
-    <section id="pilares" class="container section">
-        <h2>Nossos Pilares</h2>
-        <p class="subtitle">Como unimos força produtiva e responsabilidade ecológica.</p>
-        
-        <div class="grid">
-            <div class="card">
-                <h3>Produção Eficiente</h3>
-                <p>Uso inteligente do solo e rotação de culturas para garantir safras recordes sem esgotar os recursos naturais.</p>
+        <section id="sobre" class="section-content">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Quem Somos</h2>
+                    <p class="section-subtitle">Autoridade, inovação e responsabilidade social no campo</p>
+                </div>
+                <div class="text-block">
+                    <p>Nascemos com o propósito claro de conectar a força do agronegócio à responsabilidade socioambiental. No <strong>Agro Forte</strong>, acreditamos que o equilíbrio técnico é a chave para uma produção que respeita o ecossistema e garante a segurança financeira das futuras gerações.</p>
+                    <p>Nossa missão é ser a principal fonte de conhecimento prático e confiável para o produtor rural modernizar sua operação com foco em sustentabilidade real, gerando valor alinhado aos novos mercados globais.</p>
+                </div>
             </div>
-            <div class="card">
-                <h3>Preservação Ativa</h3>
-                <p>Manutenção de áreas de reserva legal e proteção de nascentes, integrando a floresta ao espaço agrícola.</p>
-            </div>
-            <div class="card">
-                <h3>Energia Limpa</h3>
-                <p>Incentivo ao uso de biomassa, energia solar e biocombustíveis nas operações mecânicas do campo.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="tecnologia" class="tech-section">
-        <div class="container tech-container">
-            <div class="tech-text">
-                <h2>Tecnologia a Serviço da Natureza</h2>
-                <p>A agricultura moderna utiliza drones, sensores IoT e análise de dados para aplicar insumos na quantidade exata, reduzindo o desperdício e protegendo o ecossistema.</p>
+        <section id="conteudo" class="section-content bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Leitura em Destaque</h2>
+                    <p class="section-subtitle">Artigo técnico para aplicação imediata na sua propriedade</p>
+                </div>
+                
+                <article class="main-article">
+                    <header class="article-header">
+                        <h3>O Pilar do Sucesso Coletivo: Manejo Sustentável do Solo</h3>
+                        <div class="article-meta">Por Equipe Agro Forte | Tempo de leitura: 5 min</div>
+                    </header>
+                    <div class="article-body">
+                        <p>A sustentabilidade no campo frequentemente enfrenta o falso dilema entre preservação e produtividade. Contudo, dados técnicos e práticos demonstram que a saúde do solo é o fator de maior correlação com a rentabilidade a longo prazo.</p>
+                        <p>Práticas como a rotação de culturas, o plantio direto e a integração lavoura-pecuária-floresta (ILPF) não são apenas conceitos ecológicos; são estratégias de resiliência hídrica e térmica que protegem o capital do produtor contra os extremos climáticos.</p>
+                        <blockquote>
+                            "O solo não é um suporte inerte para insumos, mas um ecossistema vivo que determina o potencial teto produtivo da lavoura."
+                        </blockquote>
+                        <p>Ao investir no equilíbrio biológico da terra, o produtor rural reduz a dependência de fertilizantes sintéticos de alta volatilidade cambial e abre portas para mercados premium e créditos de carbono, consolidando sua autoridade setorial.</p>
+                    </div>
+                    <div class="article-actions">
+                        <button id="btn-marcar-leitura" class="secondary-button">Marcar como lido</button>
+                        <span id="leitura-status" class="status-badge hidden">Lido ✓</span>
+                    </div>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer id="contato">
-        <div class="container footer-container">
-            <p>&copy; 2026 AgroSustentável. Todos os direitos reservados.</p>
-            <p>Desenvolvido para um futuro melhor.</p>
+        <section id="servicos" class="section-content">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Serviços & Produtos</h2>
+                    <p class="section-subtitle">Soluções planejadas para a evolução sustentável da sua fazenda</p>
+                </div>
+                <div class="grid-servicos">
+                    <div class="card">
+                        <div class="card-icon">⚡</div>
+                        <h3>Consultoria em Sustentabilidade</h3>
+                        <p>Diagnóstico completo e planos de ação personalizados para otimizar os recursos naturais e insumos da sua propriedade.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🌐</div>
+                        <h3>Tecnologia Avançada no Campo</h3>
+                        <p>Implementação de softwares de monitoramento de precisão e sensores de umidade para tomada de decisões eficientes.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📄</div>
+                        <h3>Relatórios de Impacto e Certificação</h3>
+                        <p>Adequação técnica e emissão de laudos de conformidade ambiental para acesso a linhas de crédito verde institucionais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section-content bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Entre em Contato</h2>
+                    <p class="section-subtitle">Fale com nossos especialistas em agronegócio sustentável</p>
+                </div>
+                <div class="form-container">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" required placeholder="Ex: João Silva">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail Corporativo</label>
+                            <input type="email" id="email" required placeholder="nome@empresa.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Sua Mensagem</label>
+                            <textarea id="message" required rows="5" placeholder="Como podemos ajudar a sua propriedade rural?"></textarea>
+                        </div>
+                        <button type="submit" class="cta-button form-submit">Enviar Mensagem</button>
+                    </form>
+                    <div id="form-response" class="form-message hidden"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Agro Forte - Futuro Sustentável. Todos os direitos reservados.</p>
+            <p class="footer-subtext">Plataforma minimalista focada na disseminação de conhecimento técnico e de alta autoridade.</p>
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
